@@ -1,4 +1,4 @@
-# 🌐 Personal Portfolio - Mughni Rayhan
+# 🌐 Personal Portfolio - Shibli Ahmed
 
 This is my personal **portfolio website**, built with **React.js** and **Tailwind CSS**, to showcase my skills and projects as a web developer.  
 The site highlights my work, technical expertise, and provides a way to connect with me.
@@ -23,7 +23,6 @@ The site highlights my work, technical expertise, and provides a way to connect 
 - Tailwind CSS
 - Framer Motion
 - React Router
-- Axios (with custom `useAxios` hook)
 
 **Backend**
 

@@ -1,47 +1,61 @@
-import React, { useState } from "react";
-import { FaGithub, FaLinkedin, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
-import { motion, useScroll } from "framer-motion";
-import useAxios from "../../hooks/useAxios";
-import {  toast } from 'react-toastify';
+import React, { useState } from 'react';
+import {
+  FaGithub,
+  FaLinkedin,
+  FaEnvelope,
+  FaPhoneAlt,
+  FaMapMarkerAlt,
+} from 'react-icons/fa';
+import { motion, useScroll } from 'framer-motion';
+import useAxios from '../../hooks/useAxios';
+import { toast } from 'react-toastify';
 
 export default function Contact() {
-    const scrollYProgress = useScroll().scrollYProgress
-  const [formData, setFormData] = useState({ name: "", email: "", message: "" });
-  const { post, loading, error, response } = useAxios("https://portfolio-server-one-psi.vercel.app/api/contact");
+  const scrollYProgress = useScroll().scrollYProgress;
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    message: '',
+  });
+  const { post, loading, error, response } = useAxios(
+    'https://portfolio-server-one-psi.vercel.app/api/contact'
+  );
 
-  const handleChange = (e) => {
+  const handleChange = e => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = async e => {
     e.preventDefault();
     try {
       await post(formData);
-      setFormData({ name: "", email: "", message: "" });
-      toast.success("Message sent successfully!");
+      setFormData({ name: '', email: '', message: '' });
+      toast.success('Message sent successfully!');
     } catch (err) {
       console.log(err);
-      toast.error("Failed to send message. Please try again.");
+      toast.error('Failed to send message. Please try again.');
     }
   };
 
   return (
-    <section className="py-20 px-6 md:px-20 bg-gray-900 text-white overflow-hidden" data-aos="fade-up" data-aos-duration="2000">
-     <motion.h2 className="text-3xl text-center md:text-4xl font-bold   lg:relative  lg:w-[20%] mx-auto sm:bg-gradient-to-t sm:from-primary/30 sm:via-gray-400 sm:to-gray-200 sm:bg-clip-text sm:text-transparent mb-3" >
-                     Get in Touch
-                   
-                   <motion.span style={{
-                     width: "100%",
-                       height: "2px",
-                       transformOrigin: "center",
-                     scaleX:scrollYProgress
-                   }}
-                    
-                     transition={{ duration: 0.5, ease: "easeInOut" }}
-                   className="hidden lg:block absolute left-0 top-11 bg-linear-to-r from-primary to-secondary "
-                   >
-                   </motion.span>
-                   </motion.h2>
+    <section
+      className="py-20 px-6 md:px-20 bg-gray-900 text-white overflow-hidden"
+      data-aos="fade-up"
+      data-aos-duration="2000"
+    >
+      <motion.h2 className="text-3xl text-center md:text-4xl font-bold   lg:relative  lg:w-[20%] mx-auto sm:bg-gradient-to-t sm:from-primary/30 sm:via-gray-400 sm:to-gray-200 sm:bg-clip-text sm:text-transparent mb-3">
+        Get in Touch
+        <motion.span
+          style={{
+            width: '100%',
+            height: '2px',
+            transformOrigin: 'center',
+            scaleX: scrollYProgress,
+          }}
+          transition={{ duration: 0.5, ease: 'easeInOut' }}
+          className="hidden lg:block absolute left-0 top-11 bg-linear-to-r from-primary to-secondary "
+        ></motion.span>
+      </motion.h2>
 
       <div className="flex flex-col lg:flex-row gap-10 mt-10">
         {/* Contact Form */}
@@ -84,14 +98,19 @@ export default function Contact() {
             className="bg-primary hover:bg-transparent hover:border hover:border-primary transition-all duration-300 text-white px-6 py-3 rounded-md"
             disabled={loading}
           >
-            {loading ? "Sending..." : "Send Message"}
+            {loading ? 'Sending...' : 'Send Message'}
           </button>
 
-
           <div className="flex gap-4 mt-6 text-2xl justify-center">
-            <a href="https://github.com/yourusername" target="_blank"><FaGithub /></a>
-            <a href="https://linkedin.com/in/yourusername" target="_blank"><FaLinkedin /></a>
-            <a href="mailto:youremail@example.com"><FaEnvelope /></a>
+            <a href="https://github.com/yourusername" target="_blank">
+              <FaGithub />
+            </a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank">
+              <FaLinkedin />
+            </a>
+            <a href="mailto:youremail@example.com">
+              <FaEnvelope />
+            </a>
           </div>
         </motion.form>
 
@@ -104,11 +123,10 @@ export default function Contact() {
         >
           {/* Map */}
           <div className="h-72 rounded-xl overflow-hidden shadow-lg border border-gray-700">
-           
-           <iframe 
-           title="My Location"
-           src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d14475.259566651797!2d91.88062475!3d24.90429495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1756415475842!5m2!1sen!2sbd" 
-           width="100%"
+            <iframe
+              title="My Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d49071.08619093415!2d90.6867261345882!3d23.916897603572824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3754304ce44c5b21%3A0xce082a3c68682738!2sNarsingdi!5e0!3m2!1sen!2sbd!4v1764930097057!5m2!1sen!2sbd"
+              width="100%"
               height="100%"
               allowFullScreen=""
               loading="lazy"
@@ -120,11 +138,11 @@ export default function Contact() {
           <div className="bg-gray-800 p-6 rounded-xl shadow-md flex flex-col gap-4">
             <div className="flex items-center gap-3">
               <FaMapMarkerAlt className="text-primary text-xl" />
-              <span>Baruthkhana Point, Sylhet, Bangladesh</span>
+              <span>Narsingdi, Dhaka, Bangladesh</span>
             </div>
             <div className="flex items-center gap-3">
               <FaPhoneAlt className="text-primary text-xl" />
-              <span>+880 1746 423366</span>
+              <span>+880 </span>
             </div>
           </div>
         </motion.div>
