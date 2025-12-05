@@ -8,32 +8,33 @@ import Profile from '../../assets/IMG.png';
 const about = [
   {
     id: 1,
-    title: 'My Programming Journey',
+    title: 'My Journey in Programming',
     content:
-      'I started my programming journey with curiosity about how software works, beginning with C and C++. Over time, I explored Java, and eventually found my passion in web development with JavaScript, React, and the MERN stack.',
+      'My programming adventure began with a fascination for how software functions, starting with C and C++. I later expanded my skills to Java and eventually discovered my true passion in web development, particularly with JavaScript, React, and the MERN stack.',
   },
 
   {
     id: 2,
-    title: 'The Work I Enjoy',
+    title: 'What I Love to Build',
     content:
-      'I love building user-friendly web apps with clean design and interactive features. Problem-solving excites me, and I enjoy working on real-world projects where creativity meets logic.',
+      'I find joy in creating intuitive web applications with sleek designs and engaging features. Solving problems through coding is something I thrive on, and I enjoy bringing my creative ideas to life in practical, real-world projects.',
   },
 
   {
     id: 3,
-    title: 'Hobbies & Interests',
+    title: 'My Hobbies and Passions',
     content:
-      'Outside programming, I enjoy reading tech blogs and exploring creative design. These hobbies keep me energized and bring fresh ideas into my coding work.',
+      'When I’m not coding, I love diving into tech blogs and experimenting with design. These activities help me stay inspired and constantly bring new perspectives to my programming work.',
   },
 
   {
     id: 4,
-    title: 'Future Aspirations',
+    title: 'Looking Ahead',
     content:
-      'I aim to deepen my expertise in web development and explore emerging technologies like AI and blockchain. My goal is to create impactful solutions that enhance user experiences.',
+      'In the future, I plan to deepen my skills in web development while exploring cutting-edge technologies like AI and blockchain. My ambition is to create solutions that not only solve problems but also offer enriching user experiences.',
   },
 ];
+
 
 function AboutMe() {
   const scrollYProgress = useScroll().scrollYProgress;

@@ -34,10 +34,13 @@ function Banner() {
           </h3>
 
           <p className="sm:text-lg accent-gradient text-gray-400 leading-relaxed mb-10 mt-8">
-            I’m a passionate MERN Stack Developer who loves turning ideas into
-            interactive, user-friendly web applications. With a strong
-            foundation in React.js, and modern UI frameworks, I focus on
-            creating responsive and performance-optimized solutions.
+            I'am a passionate MERN Stack Developer with a strong focus on
+            building interactive, user-friendly web applications. With expertise
+            in React.js and modern UI frameworks, I create responsive,
+            performance-optimized solutions that prioritize both functionality
+            and user experience. I am dedicated to delivering high-quality,
+            scalable applications that meet the needs of users while staying
+            up-to-date with the latest technologies.
           </p>
 
           <div className="card-wrapper h-[60px] w-[150px] mt-10">
