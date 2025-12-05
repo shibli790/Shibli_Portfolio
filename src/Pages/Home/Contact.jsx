@@ -102,10 +102,13 @@ export default function Contact() {
           </button>
 
           <div className="flex gap-4 mt-6 text-2xl justify-center">
-            <a href="https://github.com/yourusername" target="_blank">
+            <a href="https://github.com/shibli790" target="_blank">
               <FaGithub />
             </a>
-            <a href="https://linkedin.com/in/yourusername" target="_blank">
+            <a
+              href="https://www.linkedin.com/in/mdshibliahmed/"
+              target="_blank"
+            >
               <FaLinkedin />
             </a>
             <a href="mailto:youremail@example.com">
@@ -142,7 +145,7 @@ export default function Contact() {
             </div>
             <div className="flex items-center gap-3">
               <FaPhoneAlt className="text-primary text-xl" />
-              <span>+880 </span>
+              <span>+8801716-817280</span>
             </div>
           </div>
         </motion.div>
